@@ -10,7 +10,7 @@
 
 <p align="center">$\color{#FF0000}{\textsf{ 𝐼𝑑 𝑟𝑎𝑡ℎ𝑒𝑟 𝑏𝑒 𝑐𝑎𝑙𝑙𝑒𝑑 𝐸𝑙𝑙𝑖𝑜𝑡 𝑏𝑢𝑡 𝑝𝑙𝑒𝑎𝑠𝑒 𝑑𝑜𝑛𝑡 𝑐𝑎𝑙𝑙 𝑚𝑒 𝑜𝑛 𝑎 𝑤𝑒𝑖𝑟𝑑 𝑛𝑎𝑚𝑒 }}$
 
-<p align="center">$\color{#FF6835}{\textsf{ 𝑑𝑎𝑟𝑘 𝑠ℎ𝑖𝑝 𝑑𝑛𝑖 𝑜𝑟 ℎ𝑣𝑦 𝑖𝑤𝑣𝑒𝑐 }}$
+<p align="center">$\color{#FF6835}{\textsf{ one day i wont ever wake up. }}$
 
 
 
