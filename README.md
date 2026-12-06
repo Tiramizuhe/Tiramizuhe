@@ -17,12 +17,12 @@
 
 <p align="center"><img width="660" height="595" alt="Untitled247_20261117191759" src="https://github.com/user-attachments/assets/f408fecd-3f3a-4b49-bec7-e1d535b429da" />
 
- <p align="center">$\color{#FF0000}{\textsf{ 𝑤ℎ𝑦 𝑎𝑟𝑒 𝑦𝑜𝑢 𝑚𝑦 𝑐𝑙𝑎𝑟𝑖𝑡𝑦? }}$
+ <p align="center">$\color{#FF0000}{\textsf{ 8 teen }}$
 　　 　　 　　 　　 　　 　　 　　 　　 　　 　　 　　 　　
 
 <div align="center">
 
-$\color{#ff4D6D}{\textsf{he it they them\quad 15/16 iwvecuc}}$
+$\color{#ff4D6D}{\textsf{he it they them\quad 15/16 iwvecuc\quad w2i mainly afk orofftbab}}$
 
 </div>
 
