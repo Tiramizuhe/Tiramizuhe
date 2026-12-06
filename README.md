@@ -8,9 +8,8 @@
   
 <p align="center">$\color{#FF0045}{\textsf{  𝑓𝑖𝑛𝑎𝑙𝑙𝑦 𝑖 𝑐𝑎𝑛 𝑚𝑎𝑘𝑒 𝑡ℎ𝑖𝑠 𝑚𝑜𝑟𝑒 𝑏𝑒𝑡𝑡𝑒𝑟 𝑜𝑛 𝑝ℎ𝑜𝑛𝑒𝑒 𝑐𝑜𝑢𝑔ℎ 𝑜𝑘 𝑑𝑖𝑒𝑠 𝑖𝑛𝑠𝑡𝑎𝑛𝑙𝑦 }}$
 
-<p align="center">$\color{#FF0000}{\textsf{ 𝐼𝑑 𝑟𝑎𝑡ℎ𝑒𝑟 𝑏𝑒 𝑐𝑎𝑙𝑙𝑒𝑑 𝐸𝑙𝑙𝑖𝑜𝑡 𝑏𝑢𝑡 𝑝𝑙𝑒𝑎𝑠𝑒 𝑑𝑜𝑛𝑡 𝑐𝑎𝑙𝑙 𝑚𝑒 𝑜𝑛 𝑎 𝑤𝑒𝑖𝑟𝑑 𝑛𝑎𝑚𝑒 }}$
 
-<p align="center">$\color{#FF6835}{\textsf{ one day i wont ever wake up. }}$
+<p align="center">$\color{#FF6835}{\textsf{ doing art coms, sign ata and I'll prob make it at straw }}$
 
 
 
@@ -22,7 +21,7 @@
 
 <div align="center">
 
-$\color{#ff4D6D}{\textsf{he it they them\quad 15/16 iwvecuc\quad w2i mainly afk orofftbab}}$
+$\color{#ff4D6D}{\textsf{he it they them\quad 15/16 iwvecuc\quad w2i mainly afk or offtbab}}$
 
 </div>
 
