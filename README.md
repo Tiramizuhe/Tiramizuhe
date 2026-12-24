@@ -42,7 +42,7 @@ $\color{#ff4D6D}{\textsf{he it they them\quad 15/16 iwvecuc\quad w2i mainly afk 
   * <summary>$\color{#FF0000}{\textsf{Travis (♥︎)}}$</summary>
   * <summary>$\color{#490000}{\textsf{Andre (♥︎)}}$</summary> 
   * <summary>$\color{#FF4D6D}{\textsf{Adam (friends only) }}$</summary> 
-  * <summary>$\color{#FF6835}{\textsf{Pest}}$</summary>
+  * <summary>$\color{#FF6835}{\textsf{Sophie}}$</summary>
 </details>
 
 </div>
