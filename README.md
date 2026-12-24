@@ -9,7 +9,7 @@
 <p align="center">$\color{#FF0045}{\textsf{  𝑓𝑖𝑛𝑎𝑙𝑙𝑦 𝑖 𝑐𝑎𝑛 𝑚𝑎𝑘𝑒 𝑡ℎ𝑖𝑠 𝑚𝑜𝑟𝑒 𝑏𝑒𝑡𝑡𝑒𝑟 𝑜𝑛 𝑝ℎ𝑜𝑛𝑒𝑒 𝑐𝑜𝑢𝑔ℎ 𝑜𝑘 𝑑𝑖𝑒𝑠 𝑖𝑛𝑠𝑡𝑎𝑛𝑙𝑦 }}$
 
 
-<p align="center">$\color{#FF6835}{\textsf{ doing art coms, sign ata and I'll prob make it at straw }}$
+<p align="center">$\color{#FF6835}{\textsf{ Ill probably have to remake this again cuz it's ugly asf 😮‍💨}}$
 
 
 
