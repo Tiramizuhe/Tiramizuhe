@@ -18,9 +18,6 @@
 
 <p align="center">$\color{#534a43}{\textsf{ 15 iwecuc ok. .???? }}$
 
-
-
-<p align="center">$\color{#8f644d}{\textsf{ Elliot drawing made by  https://www.tumblr.com/magiturge }}$
-
+<p align="center">$\color{#8f644d}{\textsf{ Elliot drawing made by magiturge on Tumblr }}$
 
 <p align="center">$\color{#806c6a}{\textsf{ FEED US MORE OF YOUR DRAWINGS MAGITURGE YOUR DRAWINGS ARE YUMMY}}$
