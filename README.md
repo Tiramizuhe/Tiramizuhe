@@ -20,7 +20,7 @@
 
 
 
-<p align="center">$\color{#8f644d}{\textsf{ Elliot drawing made by  https://www.tumblr.com/magiturge}}$
+<p align="center">$\color{#8f644d}{\textsf{ Elliot drawing made by  https://www.tumblr.com/magiturge }}$
 
 
 <p align="center">$\color{#806c6a}{\textsf{ FEED US MORE OF YOUR DRAWINGS MAGITURGE YOUR DRAWINGS ARE YUMMY}}$
