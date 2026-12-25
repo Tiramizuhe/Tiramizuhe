@@ -2,7 +2,8 @@
 
 
 
-
+<p align="center"><img width="554" height="552" alt="image_bb038a02" src="https://github.com/user-attachments/assets/151f6e50-b4c8-4ef0-8fe7-fca57855b07d" />
+　　 　　 　　 　　 　　 　　
 <p align="center">$\color{#806c6a}{\textsf{ ˝ pizza coming right up ! !˝ }}$
 
 <p align="center">$\color{#8f644d}{\textsf{ Sophie / Elliot / Ico  ,,★ 8teen || im a Castiel and Elliot kin, doubles dni}}$
@@ -10,14 +11,8 @@
 
 
 
-
-<p align="center"><img width="554" height="552" alt="image_bb038a02" src="https://github.com/user-attachments/assets/151f6e50-b4c8-4ef0-8fe7-fca57855b07d" />
-　　 　　 　　 　　 　　 　　
-
-
-
 <p align="center">$\color{#534a43}{\textsf{ 15 iwecuc ok. .???? }}$
 
 <p align="center">$\color{#8f644d}{\textsf{ Elliot drawing made by magiturge on Tumblr }}$
 
-<p align="center">$\color{#806c6a}{\textsf{ FEED US MORE OF YOUR DRAWINGS MAGITURGE YOUR DRAWINGS ARE YUMMY}}$
+making BYU laterrr hahaha ok bye
