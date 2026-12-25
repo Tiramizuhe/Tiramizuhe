@@ -12,11 +12,5 @@
 
 
 
-
-
-<div align="center">
-
-$\color{#534a43}{\textsf{15/16 iwvecuc(this is an wip so i gotta do this later)}}$
-
-</div>
+<p align="center">$\color{#534a43}{\textsf{ 15 iwecuc ok. .???? }}$
 
