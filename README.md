@@ -16,7 +16,7 @@
 
 <div align="center">
 
-$\color{#ff4D6D}{\textsf{15/16 iwvecuc(this is an wip so i gotta do this later)}}$
+$\color{#534a43}{\textsf{15/16 iwvecuc(this is an wip so i gotta do this later)}}$
 
 </div>
 
