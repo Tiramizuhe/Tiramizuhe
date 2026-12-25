@@ -11,7 +11,7 @@
 
 
 
-<p align="center"><img width="864" height="752" alt="image_bb038a02" src="https://github.com/user-attachments/assets/151f6e50-b4c8-4ef0-8fe7-fca57855b07d" />
+<p align="center"><img width="664" height="552" alt="image_bb038a02" src="https://github.com/user-attachments/assets/151f6e50-b4c8-4ef0-8fe7-fca57855b07d" />
 　　 　　 　　 　　 　　 　　
 
 
