@@ -8,8 +8,7 @@
 
 <p align="center">$\color{#8f644d}{\textsf{ Sophie / Elliot / Ico  ,,★ 8teen || im a Castiel and Elliot kin, doubles dni}}$
 
-<p align="center">$\color{#8f644d}{\textsf{ Elliot drawing made by magiturge on Tumblr }}
+<p align="center">$\color{#8f644d}{\textsf{ Elliot drawing made by magiturge on Tumblr }}$
 
 
-  ✦
-  >$\color{#806c6a}{\textsf{ BYI }}$
+  
