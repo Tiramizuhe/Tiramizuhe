@@ -10,9 +10,10 @@
 
 <p align="center">$\color{#8f644d}{\textsf{ Elliot drawing made by magiturge on Tumblr }}$
 
-        <details>
+       
+   <details>
         <summary><b> BYI </b></summary>
 
-        </details>
+   </details>
 
 
