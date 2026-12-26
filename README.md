@@ -27,3 +27,7 @@ Some things you must know before you become friends with me: I might be rude som
 </blockquote>
 
 </details>
+
+<p align="center"><img width="428" height="303" alt="Untitled276_20261227065005" src="https://github.com/user-attachments/assets/254d1efe-b667-42ee-b214-e9edea6c3e62" />
+
+<p align="center">$\color{#806c6a}{\textsf{ this is the friend im talking about also follow him or i might do something bad to you hah ok }}$
