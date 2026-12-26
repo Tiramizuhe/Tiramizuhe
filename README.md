@@ -15,4 +15,4 @@
 
 <p align="center">$\color{#8f644d}{\textsf{ Elliot drawing made by magiturge on Tumblr }}$
 
-making BYU laterrr hahaha ok bye
+making BYi laterrr hahaha ok bye
