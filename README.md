@@ -6,7 +6,7 @@
 　　 　　 　　 　　 　　 　　
 <p align="center">$\color{#806c6a}{\textsf{ ˝ hello ! !˝ }}$
 
-<p align="center">$\color{#8f644d}{\textsf{ Sophie / Elliot / Ico ' 8teen || im a Castiel , narrator & Elliot kin doubles dni}}$
+<p align="center">$\color{#8f644d}{\textsf{ Sophie / Elliot / Ico ' 8teen || im a Castiel , narrator , Elliot kin doubles dni}}$
 
 <p align="center">$\color{#8f644d}{\textsf{ Elliot drawing made by magiturge on Tumblr }}$
 
