@@ -4,9 +4,9 @@
 
 <p align="center"><img width="554" height="552" alt="image_bb038a02" src="https://github.com/user-attachments/assets/151f6e50-b4c8-4ef0-8fe7-fca57855b07d" />
 　　 　　 　　 　　 　　 　　
-<p align="center">$\color{#806c6a}{\textsf{ ˝ pizza coming right up ! !˝ }}$
+<p align="center">$\color{#806c6a}{\textsf{ ˝ hello ! !˝ }}$
 
-<p align="center">$\color{#8f644d}{\textsf{ Sophie / Elliot / Ico  ,,★ 8teen || im a Castiel and Elliot kin, doubles dni}}$
+<p align="center">$\color{#8f644d}{\textsf{ Sophie / Elliot / Ico ' 8teen || im a Castiel , narrator & Elliot kin doubles dni}}$
 
 <p align="center">$\color{#8f644d}{\textsf{ Elliot drawing made by magiturge on Tumblr }}$
 
@@ -30,4 +30,4 @@ Some things you must know before you become friends with me: I might be rude som
 
 <p align="center"><img width="428" height="303" alt="Untitled276_20261227065005" src="https://github.com/user-attachments/assets/254d1efe-b667-42ee-b214-e9edea6c3e62" />
 
-<p align="center">$\color{#806c6a}{\textsf{ this is the friend im talking about bro his silly asf im not lying }}$
+<p align="center">$\color{#806c6a}{\textsf{ the silly ah duo 💔}}$
