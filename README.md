@@ -20,7 +20,7 @@
 <details>
 <summary>important things </summary>
 
-Some things you must know before you become friends with me: I might be rude sometimes, and I can be dry whenever I talk or when you start a conversation. I can also be an asshole or full of bullshit. I prefer that you not interact with me because of this, as I usually just hang out with my friends or spend time alone. I don't really like interacting with strangers or people I don't know very well. I mean, it's your choice whether to interact with me or whisper to me in chat. I'm sometimes off-tab or just drawing, so I recommend people who are annoyed interacting with extreme caution, I might block  without giving any excuses or explanations—you'll have to figure out why yourself. Also, for those who aren't my friends or not in my github bio , please don't sit next to me or do anything else, as I get uncomfortable easily.
+Some things you must know before you become friends with me: I might be rude sometimes, and I can be dry whenever I talk or when you start a conversation. I can also be an asshole or full of bullshit. I prefer that you not interact with me because of this, as I usually just hang out with my friends or spend time alone. I don't really like interacting with strangers or people I don't know very well. I mean, it's your choice whether to interact with me or whisper to me in chat. I'm sometimes off-tab or just drawing, so I recommend people who are annoyed interacting with extreme caution, I might block  without giving any excuses or explanations—you'll have to figure out why yourself. Also, for those who aren't my friends or not in my github bio , please don't sit next to me , randomly cuddle in front of me to cover or do anything else, as I get uncomfortable easily.
 
 </details>
 
