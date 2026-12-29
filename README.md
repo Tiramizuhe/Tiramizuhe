@@ -4,7 +4,7 @@
 
 <p align="center"><img width="554" height="552" alt="image_bb038a02" src="https://github.com/user-attachments/assets/151f6e50-b4c8-4ef0-8fe7-fca57855b07d" />
 　　 　　 　　 　　 　　 　　
-<p align="center">$\color{#806c6a}{\textsf{ ˝ hello ! !˝ }}$
+<p align="center">$\color{#806c6a}{\textsf{ ˝ wind up bird ˝ }}$
 
 <p align="center">$\color{#8f644d}{\textsf{ Sophie / Elliot / Ico ' 8teen || im a Castiel , narrator , Elliot kin doubles dni}}$
 
@@ -35,4 +35,4 @@ One more thing: if you sign my Atabook just to say "kys" (kill yourself), I'll h
 </details>
 
 
-<p align="center">$\color{#8f644d}{\textsf{ dni list : @FadedDayooo }}$
+<p align="center">$\color{#64473f}{\textsf{ dni list : @FadedDayooo }}$
