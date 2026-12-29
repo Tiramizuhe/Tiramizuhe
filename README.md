@@ -35,3 +35,4 @@ One more thing: if you sign my Atabook just to say "kys" (kill yourself), I'll h
 </details>
 
 
+<p align="center">$\color{#8f644d}{\textsf{ dni list : @FadedDayooo }}$
