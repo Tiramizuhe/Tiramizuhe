@@ -35,4 +35,29 @@ One more thing: if you sign my Atabook just to say "kys" (kill yourself), I'll h
 </details>
 
 
-<p align="center">$\color{#64473f}{\textsf{ dni list : @FadedDayooo }}$
+<blockquote>
+<details>
+<summary> dni list </summary>
+
+1. FadedDayooo
+2. -
+3. -
+4. -
+
+</details>
+
+</blockquote>
+
+</details>
+
+<blockquote>
+<details>
+<summary> interested on fandoms + movies </summary>
+
+fandoms: 
+
+wip
+
+movies:
+
+wip
