@@ -154,7 +154,7 @@ wip
 <details>
 <summary> servers you can find me + area </summary>
 
-1 . im mostly at ss2 (safe serv 2) with my friends or hang out alone (near spwan) 
+1 . im mostly at ss2 (safe serv 2) with my friends or hang out alone (near spwan) and if my friends are all offline i usually go to library to sit there and let someone cuddle me for free
 
 2 . im sometimes go on 18+ to be alone or wait for my friend (near bakery or either the library i mostly choose library to sit there) 
 
