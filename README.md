@@ -140,9 +140,9 @@ Loot monkeys
 
 <blockquote>
 <details>
-<summary> favorite youtubers </summary>
+<summary> wip </summary>
 
-KREW  (i only like them because they're funny) 
+wip
 
 </details>
 
