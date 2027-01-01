@@ -58,6 +58,7 @@ and second of all you can vent to me anytime but I'm not really good at comforti
 <details>
  <summary> interested on fandoms , movies, games </summary>
 
+_________
 
 fandom:
 
@@ -75,7 +76,7 @@ happy tree family
 
 unstable smp
 
-
+__________
 
 movies:
 
@@ -93,6 +94,7 @@ Jumanji
 
 American horror movies
 
+___________
 
 games thats on play store 
 
@@ -106,6 +108,7 @@ among us
 
 colorful stage (pjsk) 
 
+___________
 
 games on roblox:
 
