@@ -56,7 +56,7 @@ and second of all you can vent to me anytime but I'm not really good at comforti
 
 <blockquote>
 <details>
- <summary> interested on fandoms , movies, games </summary>
+ <summary> interested 𓆪 </summary>
 
 _________
 
