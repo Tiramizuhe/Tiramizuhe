@@ -132,6 +132,12 @@ DOGMA
 
 Loot monkeys
 
+</details>
+
+</blockquote>
+
+</details> 
+
 <blockquote>
 <details>
 <summary> favorite youtubers </summary>
