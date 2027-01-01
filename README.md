@@ -56,12 +56,99 @@ and second of all you can vent to me anytime but I'm not really good at comforti
 
 <blockquote>
 <details>
-<summary> interested on fandoms + movies </summary>
+ <summary> interested on fandoms , movies, games </summary>
 
-fandoms: 
+fandom:
 
-wip
+forsaken
+
+Die of death
+
+slendytubbies
+
+P! (Phighting) 
+
+Dandys world
+
+happy tree family
+
+unstable smp
+
 
 movies:
 
-wip
+zeroday2003
+
+wolfs (2024) 
+
+Fight club 
+
+Hannibal
+
+cat in the hat
+
+Jumanji
+
+American horror movies
+
+games thats on play store 
+
+cry of fear
+
+Genshin impact
+
+Sally face
+
+among us
+
+colorful stage (pjsk) 
+
+games on roblox:
+
+thats not my nanny
+
+Slendytubbies VS Redux
+
+sewh (something evil will happen
+
+forsaken
+
+demonology
+
+Weird:bio 
+
+Phighting
+
+Regrevator
+
+DOGMA
+
+Loot monkeys
+
+<blockquote>
+<details>
+<summary> favorite youtubers </summary>
+
+KREW  (i only like them because they're funny) 
+
+</details>
+
+</blockquote>
+
+</details>
+
+<blockquote>
+<details>
+<summary> servers you can find me + area </summary>
+
+1 . im mostly at ss2 (safe serv 2) with my friends or hang out alone (near spwan) 
+
+2 . im sometimes go on 18+ to be alone or wait for my friend (near bakery or either the library i mostly choose library to sit there) 
+
+3 . i don't really like going to ss1 but you can just find me in the corner of the map like all the way in the corner mostly im near a tree or a lake
+
+</details>
+
+</blockquote>
+
+</details>
