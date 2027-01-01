@@ -28,6 +28,10 @@ Also, for those who aren't my friends or listed in my GitHub bio, please don't s
 
 One more thing: if you sign my Atabook just to say "kys" (kill yourself), I'll have to block you permanently. If you want to apologize, you're too late. If you're very close to me, that's okay, but if not, welp, I'll stay quiet and won't respond to any of your messages. I also might swear at people who make me uncomfortable, so please don't push my boundaries—I already get uneasy easily and bottle things up. If I don't like you, I'll put you on my DNI (Do Not Interact) list below but if you wanna know why is because your not really fun to interact with. 
 
+
+and second of all you can vent to me anytime but I'm not really good at comforting people so if you wanna vent to me it's alright idm. 
+
+
 </details>
 
 </blockquote>
