@@ -58,6 +58,7 @@ and second of all you can vent to me anytime but I'm not really good at comforti
 <details>
  <summary> interested on fandoms , movies, games </summary>
 
+
 fandom:
 
 forsaken
@@ -73,6 +74,7 @@ Dandys world
 happy tree family
 
 unstable smp
+
 
 
 movies:
@@ -91,6 +93,7 @@ Jumanji
 
 American horror movies
 
+
 games thats on play store 
 
 cry of fear
@@ -102,6 +105,7 @@ Sally face
 among us
 
 colorful stage (pjsk) 
+
 
 games on roblox:
 
