@@ -26,7 +26,7 @@ Ultimately, it's your choice whether to interact with me or whisper to me in cha
 
 Also, for those who aren't my friends or listed in my GitHub bio, please don't sit next to me, randomly cuddle in front of me to cover me, or do anything else, as I get uncomfortable easily. If you see my name saying "totally fine" or "just a bullsh/ person," I'm really fine—you don't need to worry about me, alright?
 
-One more thing: if you sign my Atabook just to say "kys" (kill yourself), I'll have to block you permanently. If you want to apologize, you're too late. If you're very close to me, that's okay, but if not, welp, I'll stay quiet and won't respond to any of your messages. I also might swear at people who make me uncomfortable, so please don't push my boundaries—I already get uneasy easily and bottle things up. If I don't like you, I'll put you on my DNI (Do Not Interact) list below but if you wanna know why is because your not really fun to interact with. 
+One more thing: if you sign my Atabook just to say "kys" (kill yourself), I'll have to block you permanently. If you want to apologize, you're too late. If you're very close to me, that's okay, but if not, welp, I'll stay quiet and won't respond to any of your messages. I also might swear at people who make me uncomfortable, so please don't push my boundaries—I already get uneasy easily and bottle things up. If I don't like you, I'll put you on my DNI (Do Not Interact) list below but if you wanna know why is because your not really fun to interact with or your problematic
 
 
 and second of all you can vent to me anytime but I'm not really good at comforting people so if you wanna vent to me it's alright idm. 
