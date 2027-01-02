@@ -125,13 +125,15 @@ wip
 
 <blockquote>
 <details>
-<summary> servers you can find me + area </summary>
+<summary> ﹒ ︵ ﹒ ⊹ ﹒ WHERE TO FIND ME ﹒ ⊹ ﹒ ︵ ﹒ </summary>
 
-1 . im mostly at ss2 (safe serv 2) with my friends or hang out alone (near spwan) and if my friends are all offline i usually go to library to sit there and let someone cuddle me for free
 
-2 . im sometimes go on 18+ to be alone or wait for my friend (near bakery or either the library i mostly choose library to sit there) 
-
-3 . i don't really like going to ss1 but you can just find me in the corner of the map like all the way in the corner mostly im near a tree or a lake
+୧ ‧₊˚ SS2 (Safe Server 2) ┆ Main Spot
+╰┈➤ Mostly hanging out with friends or chilling alone near spawn. When everyone is offline, I'll be on the small couch on the right side inside the bakery.
+୧ ‧₊˚ 18+ Server ┆ Solo Time
+╰┈➤ Sometimes hop on here just to be alone, usually hanging out right outside the library.
+୧ ‧₊˚ SS1 (Safe Server 1) ┆ Rarely Online
+╰┈➤ Not really a fan of this server, but if I am here, check under the tree at the far-left edge of the map.
 
 </details>
 
