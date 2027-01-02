@@ -141,6 +141,12 @@ wip
 
 </details>
 
- <img width="500" height="450" alt="Screenshot_20270102_173908_Pony Town" src="https://github.com/user-attachments/assets1836f4e9-e37e-443e-b2ba-f7b9ed1513f5" />
-       uhm this screenshot it for my friend to see on what I'm making for him
+<blockquote>
+<details>
+<summary> for my friend to see on what I'm making for him </summary>
 
+<img width="1080" height="2340" alt="Screenshot_20270102_173908_Pony Town" src="https://github.com/user-attachments/assets/85bc5eda-f09c-4edb-b2d2-86c72e000579" />
+
+
+
+ 
