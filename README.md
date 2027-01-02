@@ -55,89 +55,57 @@ and second of all you can vent to me anytime but I'm not really good at comforti
 </details>
 
 <blockquote>
-<details>
- <summary> interested 𓆪 </summary>
+  <details>
+    <summary>﹒ ︵ ﹒ ⊹ ﹒ <b>INTERESTS</b> ﹒ ⊹ ﹒ ︵ ﹒</summary>
 
-_________
+   <br>
 
-fandom:
+   ୧ ‧₊˚ <b>Fandoms</b>
+    <br>╰┈➤ Forsaken
+    <br>╰┈➤ Die of Death
+    <br>╰┈➤ Slendytubbies
+    <br>╰┈➤ P! (Phighting)
+    <br>╰┈➤ Dandy's World
+   <br>╰┈➤ Happy Tree Friends
+   <br>╰┈➤ Unstable SMP
+   <br>╰┈➤ Bad Things
 
-forsaken
+   <br><br>
 
-Die of death
+   ୧ ‧₊˚ <b>Movies &amp; Shows</b>
+   <br>╰┈➤ Zero Day (2003)
+   <br>╰┈➤ Wolfs (2024)
+   <br>╰┈➤ Fight Club
+   <br>╰┈➤ Hannibal
+   <br>╰┈➤ The Cat in the Hat
+   <br>╰┈➤ Jumanji
+   <br>╰┈➤ American Horror Story / Movies
 
-slendytubbies
+   <br><br>
 
-P! (Phighting) 
+   ୧ ‧₊˚ <b>Mobile and PC Games</b>
+   <br>╰┈➤ Cry of Fear
+   <br>╰┈➤ Genshin Impact
+   <br>╰┈➤ Sally Face
+   <br>╰┈➤ Among Us
+   <br>╰┈➤ Colorful Stage (PJSK)
 
-Dandys world
+   <br><br>
 
-happy tree family
+   ୧ ‧₊˚ <b>Roblox Games</b>
+   <br>╰┈➤ That's Not Auntie
+   <br>╰┈➤ Slendytubbies VS Redux
+   <br>╰┈➤ SEWH (Something Evil Will Happen)
+   <br>╰┈➤ Forsaken
+   <br>╰┈➤ Demonology
+   <br>╰┈➤ weird:bio   
+   <br>╰┈➤ Phighting
+   <br>╰┈➤ Regretevator
+   <br>╰┈➤ DOGMA
+   <br>╰┈➤ Last Monkeys
 
-unstable smp
-
-Bad things 
-
-__________
-
-movies:
-
-zeroday2003
-
-wolfs (2024) 
-
-Fight club 
-
-Hannibal
-
-cat in the hat
-
-Jumanji
-
-American horror movies
-
-___________
-
-games thats on play store 
-
-cry of fear
-
-Genshin impact
-
-Sally face
-
-among us
-
-colorful stage (pjsk) 
-
-___________
-
-games on roblox:
-
-thats not auntie
-
-Slendytubbies VS Redux
-
-sewh (something evil will happen) 
-
-forsaken
-
-demonology
-
-Weird:bio 
-
-Phighting
-
-Regrevator
-
-DOGMA
-
-Loot monkeys
-
-P! (phighting) 
-
-
-</details>
+  </details>
+</blockquote>
 
 </blockquote>
 
