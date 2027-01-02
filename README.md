@@ -76,6 +76,8 @@ happy tree family
 
 unstable smp
 
+Bad things 
+
 __________
 
 movies:
@@ -116,7 +118,7 @@ thats not auntie
 
 Slendytubbies VS Redux
 
-sewh (something evil will happen
+sewh (something evil will happen) 
 
 forsaken
 
@@ -131,6 +133,9 @@ Regrevator
 DOGMA
 
 Loot monkeys
+
+P! (phighting) 
+
 
 </details>
 
